@@ -11,14 +11,7 @@ This project assumes that you already have a background in computer vision. If y
 
 Once an image has been segmented, it is often possible to extract useful information from each region. For example, we may want to measure the size, shape, or color of each object in an image. This information can then be used for various purposes, such as identifying objects in a scene or detecting abnormalities in medical images.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
