@@ -71,10 +71,9 @@ It is a simple image segmentation technique that involves setting a single thres
 
 ```python
 import cv2
-from google.colab.patches import cv2_imshow
 import matplotlib.pyplot as plt
 # Load image from file
-image1 = cv2.imread('/content/drive/MyDrive/Colab Notebooks/Images/Calender.jpg')
+image1 = cv2.imread('data/Calender.jpg')
 img = cv2.cvtColor(image1, cv2.COLOR_BGR2GRAY)
 # Apply global thresholding
 thresh_value, thresh_image = cv2.threshold(img, 120, 255, cv2.THRESH_BINARY)
@@ -127,7 +126,7 @@ cv.THRESH_TOZERO_INV: Inverted or Opposite case of cv2.THRESH_TOZERO.
 import cv2
 import matplotlib.pyplot as plt
 # Load image from file
-image1 = cv2.imread('/content/drive/MyDrive/Colab Notebooks/Images/Calender.jpg')
+image1 = cv2.imread('data/Calender.jpg')
 img = cv2.cvtColor(image1, cv2.COLOR_BGR2GRAY)
 # Apply global thresholding
 thresh_value, thresh_binary_INV = cv2.threshold(img, 120, 255, cv2.THRESH_BINARY_INV)
@@ -174,7 +173,7 @@ Here's an example of how to perform adaptive thresholding using OpenCV in Python
 ```python
 import cv2
 # Read the image in grayscale
-image1 = cv2.imread('/content/drive/MyDrive/Colab Notebooks/Images/Calender.jpg')
+image1 = cv2.imread('data/Calender.jpg')
 img = cv2.cvtColor(image1, cv2.COLOR_BGR2GRAY)
 # Apply adaptive thresholding
 ADP_thresh_image = cv2.adaptiveThreshold(img, 255, cv2.ADAPTIVE_THRESH_MEAN_C, cv2.THRESH_BINARY, 11, 2)
@@ -221,7 +220,7 @@ Here's an example of how to perform Otsu's thresholding using OpenCV in Python:
 ```python
 import cv2
 # Read the image in grayscale
-image1 = cv2.imread('/content/drive/MyDrive/Colab Notebooks/Images/Bimodal_img_1.jpeg')
+image1 = cv2.imread('data/Bimodal_img_1.jpeg')
 img = cv2.cvtColor(image1, cv2.COLOR_BGR2GRAY)
 # Apply Otsu's thresholding
 ret, thresh_image = cv2.threshold(img, 0, 255, cv2.THRESH_BINARY+cv2.THRESH_OTSU)
@@ -253,7 +252,7 @@ Let's see our image has bimodal histogram or not?
 import cv2
 from matplotlib import pyplot as plt
 # Read the image in grayscale
-image1 = cv2.imread('/content/drive/MyDrive/Colab Notebooks/Images/Bimodal_img_1.jpeg')
+image1 = cv2.imread('data/Bimodal_img_1.jpeg')
 img = cv2.cvtColor(image1, cv2.COLOR_BGR2GRAY)
 # Calculate the histogram
 hist = cv2.calcHist([img], [0], None, [256], [0, 256])
@@ -299,7 +298,7 @@ Here's an example of how to perform edge-based segmentation using the Canny edge
 import cv2
 import numpy as np
 # Read the image
-img = cv2.imread('/content/drive/MyDrive/Colab Notebooks/Images/Calender.jpg')
+img = cv2.imread('data/Calender.jpg')
 # Convert the image to grayscale
 gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 # Apply Gaussian smoothing to remove noise
@@ -335,7 +334,7 @@ Here's an example of how to use the Sobel operator for edge detection in OpenCV 
 import cv2
 import numpy as np
 # Read the image
-img = cv2.imread('/content/drive/MyDrive/Colab Notebooks/Images/Calender.jpg')
+img = cv2.imread('data/Calender.jpg')
 # Convert the image to grayscale
 gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 # Apply Sobel edge detection in the x direction
@@ -376,7 +375,7 @@ Here's an example Python code for Laplacian edge detection using OpenCV:
 import cv2
 import numpy as np
 # Read the image
-img = cv2.imread('/content/drive/MyDrive/Colab Notebooks/Images/Calender.jpg')
+img = cv2.imread('data/Calender.jpg')
 # Convert the image to grayscale
 gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 # Apply Laplacian edge detection
